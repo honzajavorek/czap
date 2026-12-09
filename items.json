@@ -1364,9 +1364,9 @@
         "url": "https://czap.cz/Sys/PublicProfile/58885032/5485226",
         "name": "Gerlachová, Eva",
         "membership": "Řádné členství",
-        "location": "Bruselská 14, Praha 2",
-        "mapycom_url": "https://mapy.com/zakladni?q=Bruselsk%C3%A1%2014%2C%20Praha%202",
-        "googlemaps_url": "https://www.google.com/maps?q=Bruselsk%C3%A1%2014%2C%20Praha%202",
+        "location": "Krakovská 7, Praha 2",
+        "mapycom_url": "https://mapy.com/zakladni?q=Krakovsk%C3%A1%207%2C%20Praha%202",
+        "googlemaps_url": "https://www.google.com/maps?q=Krakovsk%C3%A1%207%2C%20Praha%202",
         "availability": "Přijímám nové klienty"
     },
     {
@@ -7264,10 +7264,10 @@
         "url": "https://czap.cz/Sys/PublicProfile/61703659/5485226",
         "name": "Oberstein, Jan",
         "membership": "Řádné členství",
-        "location": "Wuchterlova 5, Praha 6, Praha",
-        "mapycom_url": "https://mapy.com/zakladni?q=Wuchterlova%205%2C%20Praha%206%2C%20Praha",
-        "googlemaps_url": "https://www.google.com/maps?q=Wuchterlova%205%2C%20Praha%206%2C%20Praha",
-        "availability": "Přijímám nové klienty"
+        "location": "Vodičkova 791, Praha 1, Praha",
+        "mapycom_url": "https://mapy.com/zakladni?q=Vodi%C4%8Dkova%20791%2C%20Praha%201%2C%20Praha",
+        "googlemaps_url": "https://www.google.com/maps?q=Vodi%C4%8Dkova%20791%2C%20Praha%201%2C%20Praha",
+        "availability": "Info o dostupnosti na vyžádání"
     },
     {
         "id": 61703864,
@@ -17367,6 +17367,16 @@
         "location": "Bulharská 61, Trutnov",
         "mapycom_url": "https://mapy.com/zakladni?q=Bulharsk%C3%A1%2061%2C%20Trutnov",
         "googlemaps_url": "https://www.google.com/maps?q=Bulharsk%C3%A1%2061%2C%20Trutnov",
+        "availability": "Přijímám nové klienty"
+    },
+    {
+        "id": 73655605,
+        "url": "https://czap.cz/Sys/PublicProfile/73655605/5485226",
+        "name": "Vozka, Pavel",
+        "membership": "Řádné členství",
+        "location": "Ostružnická 336/28, Olomouc",
+        "mapycom_url": "https://mapy.com/zakladni?q=Ostru%C5%BEnick%C3%A1%20336/28%2C%20Olomouc",
+        "googlemaps_url": "https://www.google.com/maps?q=Ostru%C5%BEnick%C3%A1%20336/28%2C%20Olomouc",
         "availability": "Přijímám nové klienty"
     },
     {
@@ -28460,6 +28470,16 @@
         "availability": "Info o dostupnosti na vyžádání"
     },
     {
+        "id": 98773434,
+        "url": "https://czap.cz/Sys/PublicProfile/98773434/5485226",
+        "name": "Broučková, Eliška",
+        "membership": "Řádné členství",
+        "location": "Prvního pluku 12a, Kostelec nad Labem",
+        "mapycom_url": "https://mapy.com/zakladni?q=Prvn%C3%ADho%20pluku%2012a%2C%20Kostelec%20nad%20Labem",
+        "googlemaps_url": "https://www.google.com/maps?q=Prvn%C3%ADho%20pluku%2012a%2C%20Kostelec%20nad%20Labem",
+        "availability": "Info o dostupnosti na vyžádání"
+    },
+    {
         "id": 98773526,
         "url": "https://czap.cz/Sys/PublicProfile/98773526/5485226",
         "name": "Fonville, Alexandra",
@@ -29990,6 +30010,16 @@
         "availability": "Přijímám nové klienty"
     },
     {
+        "id": 100002171,
+        "url": "https://czap.cz/Sys/PublicProfile/100002171/5485226",
+        "name": "Jaroš, Vlastimil",
+        "membership": "Kandidátní členství - ve výcviku",
+        "location": "Národní 9, Praha 1",
+        "mapycom_url": "https://mapy.com/zakladni?q=N%C3%A1rodn%C3%AD%209%2C%20Praha%201",
+        "googlemaps_url": "https://www.google.com/maps?q=N%C3%A1rodn%C3%AD%209%2C%20Praha%201",
+        "availability": "Přijímám nové klienty"
+    },
+    {
         "id": 100005642,
         "url": "https://czap.cz/Sys/PublicProfile/100005642/5485226",
         "name": "Dostálová, Andrea",
@@ -30007,6 +30037,36 @@
         "location": "Nad Rybníkem 740, Stará Ves nad Ondřejnicí",
         "mapycom_url": "https://mapy.com/zakladni?q=Nad%20Rybn%C3%ADkem%20740%2C%20Star%C3%A1%20Ves%20nad%20Ond%C5%99ejnic%C3%AD",
         "googlemaps_url": "https://www.google.com/maps?q=Nad%20Rybn%C3%ADkem%20740%2C%20Star%C3%A1%20Ves%20nad%20Ond%C5%99ejnic%C3%AD",
+        "availability": "Přijímám nové klienty"
+    },
+    {
+        "id": 100018621,
+        "url": "https://czap.cz/Sys/PublicProfile/100018621/5485226",
+        "name": "Long, Sandra",
+        "membership": "Kandidátní členství - ve výcviku",
+        "location": "Fügnerovo náměstí 3, Praha 2",
+        "mapycom_url": "https://mapy.com/zakladni?q=F%C3%BCgnerovo%20n%C3%A1m%C4%9Bst%C3%AD%203%2C%20Praha%202",
+        "googlemaps_url": "https://www.google.com/maps?q=F%C3%BCgnerovo%20n%C3%A1m%C4%9Bst%C3%AD%203%2C%20Praha%202",
+        "availability": "Info o dostupnosti na vyžádání"
+    },
+    {
+        "id": 100027427,
+        "url": "https://czap.cz/Sys/PublicProfile/100027427/5485226",
+        "name": "Kuciaková, Simona",
+        "membership": "Kandidátní členství - ve výcviku",
+        "location": "Ovenecká 7, Praha",
+        "mapycom_url": "https://mapy.com/zakladni?q=Oveneck%C3%A1%207%2C%20Praha",
+        "googlemaps_url": "https://www.google.com/maps?q=Oveneck%C3%A1%207%2C%20Praha",
+        "availability": "Přijímám nové klienty"
+    },
+    {
+        "id": 100038483,
+        "url": "https://czap.cz/Sys/PublicProfile/100038483/5485226",
+        "name": "Hendlová, Gabriela",
+        "membership": "Kandidátní členství - ve výcviku",
+        "location": "Slezská 11, Praha 2",
+        "mapycom_url": "https://mapy.com/zakladni?q=Slezsk%C3%A1%2011%2C%20Praha%202",
+        "googlemaps_url": "https://www.google.com/maps?q=Slezsk%C3%A1%2011%2C%20Praha%202",
         "availability": "Přijímám nové klienty"
     }
 ]
