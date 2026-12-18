@@ -1750,16 +1750,6 @@
         "availability": "Info o dostupnosti na vyžádání"
     },
     {
-        "id": 58885076,
-        "url": "https://czap.cz/Sys/PublicProfile/58885076/5485226",
-        "name": "Soumar, Kateřina",
-        "membership": "Řádné členství",
-        "location": "Tylova 160/12, Písek",
-        "mapycom_url": "https://mapy.com/zakladni?q=Tylova%20160/12%2C%20P%C3%ADsek",
-        "googlemaps_url": "https://www.google.com/maps?q=Tylova%20160/12%2C%20P%C3%ADsek",
-        "availability": "Info o dostupnosti na vyžádání"
-    },
-    {
         "id": 58885077,
         "url": "https://czap.cz/Sys/PublicProfile/58885077/5485226",
         "name": "Dvořáková, Radka",
@@ -8062,7 +8052,7 @@
     {
         "id": 62342930,
         "url": "https://czap.cz/Sys/PublicProfile/62342930/5485226",
-        "name": "Kubcová, Ph.D., PhDr. Mgr. Šárka",
+        "name": "Kubcová, PhDr. Mgr. Šárka",
         "membership": "Řádné členství",
         "location": "Hradec Králové 9",
         "mapycom_url": "https://mapy.com/zakladni?q=Hradec%20Kr%C3%A1lov%C3%A9%209",
@@ -9908,16 +9898,6 @@
         "mapycom_url": "https://mapy.com/zakladni?q=Dvo%C5%99%C3%A1kova%2013%2C%20Brno",
         "googlemaps_url": "https://www.google.com/maps?q=Dvo%C5%99%C3%A1kova%2013%2C%20Brno",
         "availability": "Nepřijímám nové klienty"
-    },
-    {
-        "id": 63543985,
-        "url": "https://czap.cz/Sys/PublicProfile/63543985/5485226",
-        "name": "Komorousová, Vlasta",
-        "membership": "Žádost o řádné členství",
-        "location": "Revoluce 12, Praha 4-Modřany",
-        "mapycom_url": "https://mapy.com/zakladni?q=Revoluce%2012%2C%20Praha%204-Mod%C5%99any",
-        "googlemaps_url": "https://www.google.com/maps?q=Revoluce%2012%2C%20Praha%204-Mod%C5%99any",
-        "availability": "Přijímám nové klienty"
     },
     {
         "id": 63544947,
@@ -14660,6 +14640,16 @@
         "availability": "Info o dostupnosti na vyžádání"
     },
     {
+        "id": 69158438,
+        "url": "https://czap.cz/Sys/PublicProfile/69158438/5485226",
+        "name": "Oborníková (dříve Táborská), Martina",
+        "membership": "Řádné členství",
+        "location": "Bělehradská 10/79, Praha 2",
+        "mapycom_url": "https://mapy.com/zakladni?q=B%C4%9Blehradsk%C3%A1%2010/79%2C%20Praha%202",
+        "googlemaps_url": "https://www.google.com/maps?q=B%C4%9Blehradsk%C3%A1%2010/79%2C%20Praha%202",
+        "availability": "Nepřijímám nové klienty"
+    },
+    {
         "id": 69158497,
         "url": "https://czap.cz/Sys/PublicProfile/69158497/5485226",
         "name": "Galan, Tomáš",
@@ -17488,16 +17478,6 @@
         "mapycom_url": "https://mapy.com/zakladni?q=Th%C3%A1mova%20221/7%2C%20Praha%208%20-%20Karl%C3%ADn",
         "googlemaps_url": "https://www.google.com/maps?q=Th%C3%A1mova%20221/7%2C%20Praha%208%20-%20Karl%C3%ADn",
         "availability": "Přijímám nové klienty"
-    },
-    {
-        "id": 73892607,
-        "url": "https://czap.cz/Sys/PublicProfile/73892607/5485226",
-        "name": "Barabášová, Klaudia",
-        "membership": "Kandidátní členství - ve výcviku",
-        "location": "Vyšehradská 43, Praha 2",
-        "mapycom_url": "https://mapy.com/zakladni?q=Vy%C5%A1ehradsk%C3%A1%2043%2C%20Praha%202",
-        "googlemaps_url": "https://www.google.com/maps?q=Vy%C5%A1ehradsk%C3%A1%2043%2C%20Praha%202",
-        "availability": "Info o dostupnosti na vyžádání"
     },
     {
         "id": 73897006,
@@ -21560,16 +21540,6 @@
         "availability": "Info o dostupnosti na vyžádání"
     },
     {
-        "id": 79660183,
-        "url": "https://czap.cz/Sys/PublicProfile/79660183/5485226",
-        "name": "Chmelíková, Pavlína",
-        "membership": "Kandidátní členství - ve výcviku",
-        "location": "Baťkovo náměstí 552, Hradec Králové",
-        "mapycom_url": "https://mapy.com/zakladni?q=Ba%C5%A5kovo%20n%C3%A1m%C4%9Bst%C3%AD%20552%2C%20Hradec%20Kr%C3%A1lov%C3%A9",
-        "googlemaps_url": "https://www.google.com/maps?q=Ba%C5%A5kovo%20n%C3%A1m%C4%9Bst%C3%AD%20552%2C%20Hradec%20Kr%C3%A1lov%C3%A9",
-        "availability": "Přijímám nové klienty"
-    },
-    {
         "id": 79710871,
         "url": "https://czap.cz/Sys/PublicProfile/79710871/5485226",
         "name": "Bečvářová, Petra",
@@ -22418,6 +22388,16 @@
         "mapycom_url": "https://mapy.com/zakladni?q=PsyQuo%2C%20Petrsk%C3%A1%2029%2C%20Praha%201",
         "googlemaps_url": "https://www.google.com/maps?q=PsyQuo%2C%20Petrsk%C3%A1%2029%2C%20Praha%201",
         "availability": "Info o dostupnosti na vyžádání"
+    },
+    {
+        "id": 81987176,
+        "url": "https://czap.cz/Sys/PublicProfile/81987176/5485226",
+        "name": "Novotná, Lucie",
+        "membership": "Řádné členství",
+        "location": "Ostrovského 253, Praha 5",
+        "mapycom_url": "https://mapy.com/zakladni?q=Ostrovsk%C3%A9ho%20253%2C%20Praha%205",
+        "googlemaps_url": "https://www.google.com/maps?q=Ostrovsk%C3%A9ho%20253%2C%20Praha%205",
+        "availability": "Přijímám nové klienty"
     },
     {
         "id": 82105360,
@@ -23347,16 +23327,6 @@
         "location": "Tuchořice 126, 43801, Tuchořice",
         "mapycom_url": "https://mapy.com/zakladni?q=Tucho%C5%99ice%20126%2C%2043801%2C%20Tucho%C5%99ice",
         "googlemaps_url": "https://www.google.com/maps?q=Tucho%C5%99ice%20126%2C%2043801%2C%20Tucho%C5%99ice",
-        "availability": "Přijímám nové klienty"
-    },
-    {
-        "id": 87459122,
-        "url": "https://czap.cz/Sys/PublicProfile/87459122/5485226",
-        "name": "Kružíková, Bohdana",
-        "membership": "Kandidátní členství - ve výcviku",
-        "location": "Ambulance Alkos, Jindřicha Plachty 21, Praha 5, Praha 5 Smíchov",
-        "mapycom_url": "https://mapy.com/zakladni?q=Ambulance%20Alkos%2C%20Jind%C5%99icha%20Plachty%2021%2C%20Praha%205%2C%20Praha%205%20Sm%C3%ADchov",
-        "googlemaps_url": "https://www.google.com/maps?q=Ambulance%20Alkos%2C%20Jind%C5%99icha%20Plachty%2021%2C%20Praha%205%2C%20Praha%205%20Sm%C3%ADchov",
         "availability": "Přijímám nové klienty"
     },
     {
