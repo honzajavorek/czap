@@ -977,7 +977,7 @@
         "location": "Kounicova 10, Brno",
         "mapycom_url": "https://mapy.com/zakladni?q=Kounicova%2010%2C%20Brno",
         "googlemaps_url": "https://www.google.com/maps?q=Kounicova%2010%2C%20Brno",
-        "availability": "Info o dostupnosti na vyžádání"
+        "availability": "Přijímám nové klienty"
     },
     {
         "id": 58884989,
@@ -6657,7 +6657,7 @@
         "location": "Sobotecká 254, Turnov",
         "mapycom_url": "https://mapy.com/zakladni?q=Soboteck%C3%A1%20254%2C%20Turnov",
         "googlemaps_url": "https://www.google.com/maps?q=Soboteck%C3%A1%20254%2C%20Turnov",
-        "availability": "Info o dostupnosti na vyžádání"
+        "availability": "Přijímám nové klienty"
     },
     {
         "id": 61043400,
@@ -13364,10 +13364,10 @@
         "url": "https://czap.cz/Sys/PublicProfile/68249446/5485226",
         "name": "Formánková, Lenka",
         "membership": "Kandidátní členství - ve výcviku",
-        "location": "Be Balanced, Rybničná 18, Praha 6",
-        "mapycom_url": "https://mapy.com/zakladni?q=Be%20Balanced%2C%20Rybni%C4%8Dn%C3%A1%2018%2C%20Praha%206",
-        "googlemaps_url": "https://www.google.com/maps?q=Be%20Balanced%2C%20Rybni%C4%8Dn%C3%A1%2018%2C%20Praha%206",
-        "availability": "Přijímám nové klienty"
+        "location": "Malířská 227/14, Praha 7",
+        "mapycom_url": "https://mapy.com/zakladni?q=Mal%C3%AD%C5%99sk%C3%A1%20227/14%2C%20Praha%207",
+        "googlemaps_url": "https://www.google.com/maps?q=Mal%C3%AD%C5%99sk%C3%A1%20227/14%2C%20Praha%207",
+        "availability": "Info o dostupnosti na vyžádání"
     },
     {
         "id": 68254017,
@@ -14847,7 +14847,7 @@
         "location": "Příkop 2a, Brno",
         "mapycom_url": "https://mapy.com/zakladni?q=P%C5%99%C3%ADkop%202a%2C%20Brno",
         "googlemaps_url": "https://www.google.com/maps?q=P%C5%99%C3%ADkop%202a%2C%20Brno",
-        "availability": "Nepřijímám nové klienty"
+        "availability": "Přijímám nové klienty"
     },
     {
         "id": 69552926,
@@ -17583,7 +17583,7 @@
         "id": 74196663,
         "url": "https://czap.cz/Sys/PublicProfile/74196663/5485226",
         "name": "Langpaul, Martin",
-        "membership": "Kandidátní členství - ve výcviku",
+        "membership": "Žádost o řádné členství",
         "location": "Bořivojova 17, Praha 3 Vinohrady",
         "mapycom_url": "https://mapy.com/zakladni?q=Bo%C5%99ivojova%2017%2C%20Praha%203%20Vinohrady",
         "googlemaps_url": "https://www.google.com/maps?q=Bo%C5%99ivojova%2017%2C%20Praha%203%20Vinohrady",
@@ -24327,7 +24327,7 @@
         "location": "Na Poříčí 12, Praha 1",
         "mapycom_url": "https://mapy.com/zakladni?q=Na%20Po%C5%99%C3%AD%C4%8D%C3%AD%2012%2C%20Praha%201",
         "googlemaps_url": "https://www.google.com/maps?q=Na%20Po%C5%99%C3%AD%C4%8D%C3%AD%2012%2C%20Praha%201",
-        "availability": "Přijímám nové klienty"
+        "availability": "Info o dostupnosti na vyžádání"
     },
     {
         "id": 94642926,
@@ -28084,9 +28084,9 @@
         "url": "https://czap.cz/Sys/PublicProfile/98359439/5485226",
         "name": "Opršalová, Jana",
         "membership": "Kandidátní členství - ve výcviku",
-        "location": "Petržílkova 2583/15, Praha",
-        "mapycom_url": "https://mapy.com/zakladni?q=Petr%C5%BE%C3%ADlkova%202583/15%2C%20Praha",
-        "googlemaps_url": "https://www.google.com/maps?q=Petr%C5%BE%C3%ADlkova%202583/15%2C%20Praha",
+        "location": "Janů 1318/1, Praha 5",
+        "mapycom_url": "https://mapy.com/zakladni?q=Jan%C5%AF%201318/1%2C%20Praha%205",
+        "googlemaps_url": "https://www.google.com/maps?q=Jan%C5%AF%201318/1%2C%20Praha%205",
         "availability": "Přijímám nové klienty"
     },
     {
