@@ -700,16 +700,6 @@
         "availability": "Přijímám nové klienty"
     },
     {
-        "id": 58884956,
-        "url": "https://czap.cz/Sys/PublicProfile/58884956/5485226",
-        "name": "Valer, Jan",
-        "membership": "Kandidátní členství - ve výcviku",
-        "location": "Bratislavská 2, Brno",
-        "mapycom_url": "https://mapy.com/zakladni?q=Bratislavsk%C3%A1%202%2C%20Brno",
-        "googlemaps_url": "https://www.google.com/maps?q=Bratislavsk%C3%A1%202%2C%20Brno",
-        "availability": "Nepřijímám nové klienty"
-    },
-    {
         "id": 58884957,
         "url": "https://czap.cz/Sys/PublicProfile/58884957/5485226",
         "name": "Květoňová, Andrea",
@@ -9900,6 +9890,16 @@
         "availability": "Nepřijímám nové klienty"
     },
     {
+        "id": 63543985,
+        "url": "https://czap.cz/Sys/PublicProfile/63543985/5485226",
+        "name": "Komorousová, Vlasta",
+        "membership": "Řádné členství",
+        "location": "Revoluce 12, Praha 4-Modřany",
+        "mapycom_url": "https://mapy.com/zakladni?q=Revoluce%2012%2C%20Praha%204-Mod%C5%99any",
+        "googlemaps_url": "https://www.google.com/maps?q=Revoluce%2012%2C%20Praha%204-Mod%C5%99any",
+        "availability": "Přijímám nové klienty"
+    },
+    {
         "id": 63544947,
         "url": "https://czap.cz/Sys/PublicProfile/63544947/5485226",
         "name": "Sedláková, Šárka",
@@ -12340,6 +12340,16 @@
         "availability": "Přijímám nové klienty"
     },
     {
+        "id": 67431372,
+        "url": "https://czap.cz/Sys/PublicProfile/67431372/5485226",
+        "name": "Lošanová, Veronika",
+        "membership": "Kandidátní členství - ve výcviku",
+        "location": null,
+        "mapycom_url": null,
+        "googlemaps_url": null,
+        "availability": "Přijímám nové klienty"
+    },
+    {
         "id": 67440427,
         "url": "https://czap.cz/Sys/PublicProfile/67440427/5485226",
         "name": "Greňová, Lenka",
@@ -13507,16 +13517,6 @@
         "location": "Topolova 748, Kličany",
         "mapycom_url": "https://mapy.com/zakladni?q=Topolova%20748%2C%20Kli%C4%8Dany",
         "googlemaps_url": "https://www.google.com/maps?q=Topolova%20748%2C%20Kli%C4%8Dany",
-        "availability": "Přijímám nové klienty"
-    },
-    {
-        "id": 68300207,
-        "url": "https://czap.cz/Sys/PublicProfile/68300207/5485226",
-        "name": "Bocharnikova, Nataliya",
-        "membership": "Kandidátní členství - ve výcviku",
-        "location": "Topolova 748, Klecany",
-        "mapycom_url": "https://mapy.com/zakladni?q=Topolova%20748%2C%20Klecany",
-        "googlemaps_url": "https://www.google.com/maps?q=Topolova%20748%2C%20Klecany",
         "availability": "Přijímám nové klienty"
     },
     {
@@ -17580,16 +17580,6 @@
         "availability": "Přijímám nové klienty"
     },
     {
-        "id": 74196663,
-        "url": "https://czap.cz/Sys/PublicProfile/74196663/5485226",
-        "name": "Langpaul, Martin",
-        "membership": "Žádost o řádné členství",
-        "location": "Bořivojova 17, Praha 3 Vinohrady",
-        "mapycom_url": "https://mapy.com/zakladni?q=Bo%C5%99ivojova%2017%2C%20Praha%203%20Vinohrady",
-        "googlemaps_url": "https://www.google.com/maps?q=Bo%C5%99ivojova%2017%2C%20Praha%203%20Vinohrady",
-        "availability": "Přijímám nové klienty"
-    },
-    {
         "id": 74240031,
         "url": "https://czap.cz/Sys/PublicProfile/74240031/5485226",
         "name": "Hořejšová, Petra",
@@ -20240,6 +20230,16 @@
         "availability": "Přijímám nové klienty"
     },
     {
+        "id": 77762478,
+        "url": "https://czap.cz/Sys/PublicProfile/77762478/5485226",
+        "name": "Kotmelová, Barbora",
+        "membership": "Řádné členství",
+        "location": "Na Poříčí 12, Praha",
+        "mapycom_url": "https://mapy.com/zakladni?q=Na%20Po%C5%99%C3%AD%C4%8D%C3%AD%2012%2C%20Praha",
+        "googlemaps_url": "https://www.google.com/maps?q=Na%20Po%C5%99%C3%AD%C4%8D%C3%AD%2012%2C%20Praha",
+        "availability": "Info o dostupnosti na vyžádání"
+    },
+    {
         "id": 77763186,
         "url": "https://czap.cz/Sys/PublicProfile/77763186/5485226",
         "name": "Loja, Radka",
@@ -21238,6 +21238,16 @@
         "mapycom_url": "https://mapy.com/zakladni?q=Koll%C3%A1rova%20632%2C%20Krom%C4%9B%C5%99%C3%AD%C5%BE",
         "googlemaps_url": "https://www.google.com/maps?q=Koll%C3%A1rova%20632%2C%20Krom%C4%9B%C5%99%C3%AD%C5%BE",
         "availability": "Přijímám nové klienty"
+    },
+    {
+        "id": 78991679,
+        "url": "https://czap.cz/Sys/PublicProfile/78991679/5485226",
+        "name": "Vaňková, Simona",
+        "membership": "Řádné členství",
+        "location": "Kafkova 10, Praha 6, 160 00, Praha",
+        "mapycom_url": "https://mapy.com/zakladni?q=Kafkova%2010%2C%20Praha%206%2C%20160%2000%2C%20Praha",
+        "googlemaps_url": "https://www.google.com/maps?q=Kafkova%2010%2C%20Praha%206%2C%20160%2000%2C%20Praha",
+        "availability": "Info o dostupnosti na vyžádání"
     },
     {
         "id": 79014534,
