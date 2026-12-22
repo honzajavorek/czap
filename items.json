@@ -8070,16 +8070,6 @@
         "availability": "Přijímám nové klienty"
     },
     {
-        "id": 62347844,
-        "url": "https://czap.cz/Sys/PublicProfile/62347844/5485226",
-        "name": "Valentová, Lucie",
-        "membership": "Žádost o řádné členství",
-        "location": "Praha 1",
-        "mapycom_url": "https://mapy.com/zakladni?q=Praha%201",
-        "googlemaps_url": "https://www.google.com/maps?q=Praha%201",
-        "availability": "Přijímám nové klienty"
-    },
-    {
         "id": 62353520,
         "url": "https://czap.cz/Sys/PublicProfile/62353520/5485226",
         "name": "Keharová, Klára",
@@ -12507,6 +12497,16 @@
         "location": "Národní 28, Praha 1",
         "mapycom_url": "https://mapy.com/zakladni?q=N%C3%A1rodn%C3%AD%2028%2C%20Praha%201",
         "googlemaps_url": "https://www.google.com/maps?q=N%C3%A1rodn%C3%AD%2028%2C%20Praha%201",
+        "availability": "Přijímám nové klienty"
+    },
+    {
+        "id": 67632471,
+        "url": "https://czap.cz/Sys/PublicProfile/67632471/5485226",
+        "name": "Hrubanová, Marta",
+        "membership": "Řádné členství",
+        "location": "Vodova 35, Brno",
+        "mapycom_url": "https://mapy.com/zakladni?q=Vodova%2035%2C%20Brno",
+        "googlemaps_url": "https://www.google.com/maps?q=Vodova%2035%2C%20Brno",
         "availability": "Přijímám nové klienty"
     },
     {
@@ -18160,6 +18160,16 @@
         "availability": "Přijímám nové klienty"
     },
     {
+        "id": 75215922,
+        "url": "https://czap.cz/Sys/PublicProfile/75215922/5485226",
+        "name": "Jiráček Fillingerová, Zuzana",
+        "membership": "Řádné členství",
+        "location": "Senovážné náměstí 978/23, Praha 1",
+        "mapycom_url": "https://mapy.com/zakladni?q=Senov%C3%A1%C5%BEn%C3%A9%20n%C3%A1m%C4%9Bst%C3%AD%20978/23%2C%20Praha%201",
+        "googlemaps_url": "https://www.google.com/maps?q=Senov%C3%A1%C5%BEn%C3%A9%20n%C3%A1m%C4%9Bst%C3%AD%20978/23%2C%20Praha%201",
+        "availability": "Přijímám nové klienty"
+    },
+    {
         "id": 75216106,
         "url": "https://czap.cz/Sys/PublicProfile/75216106/5485226",
         "name": "Hochel, Matej",
@@ -19308,16 +19318,6 @@
         "mapycom_url": "https://mapy.com/zakladni?q=Palack%C3%A9ho%202%2C%20%C5%A0umperk",
         "googlemaps_url": "https://www.google.com/maps?q=Palack%C3%A9ho%202%2C%20%C5%A0umperk",
         "availability": "Přijímám nové klienty"
-    },
-    {
-        "id": 77017987,
-        "url": "https://czap.cz/Sys/PublicProfile/77017987/5485226",
-        "name": "Tmějová, Kateřina",
-        "membership": "Kandidátní členství - ve výcviku",
-        "location": "Čápkova 40/37, Brno-střed",
-        "mapycom_url": "https://mapy.com/zakladni?q=%C4%8C%C3%A1pkova%2040/37%2C%20Brno-st%C5%99ed",
-        "googlemaps_url": "https://www.google.com/maps?q=%C4%8C%C3%A1pkova%2040/37%2C%20Brno-st%C5%99ed",
-        "availability": "Info o dostupnosti na vyžádání"
     },
     {
         "id": 77023843,
@@ -30077,6 +30077,86 @@
         "location": "Slezská 11, Praha 2",
         "mapycom_url": "https://mapy.com/zakladni?q=Slezsk%C3%A1%2011%2C%20Praha%202",
         "googlemaps_url": "https://www.google.com/maps?q=Slezsk%C3%A1%2011%2C%20Praha%202",
+        "availability": "Přijímám nové klienty"
+    },
+    {
+        "id": 100040907,
+        "url": "https://czap.cz/Sys/PublicProfile/100040907/5485226",
+        "name": "Valjentová, Adéla",
+        "membership": "Kandidátní členství - ve výcviku",
+        "location": "V Podhájí 765/22, Ústí nad Labem",
+        "mapycom_url": "https://mapy.com/zakladni?q=V%20Podh%C3%A1j%C3%AD%20765/22%2C%20%C3%9Ast%C3%AD%20nad%20Labem",
+        "googlemaps_url": "https://www.google.com/maps?q=V%20Podh%C3%A1j%C3%AD%20765/22%2C%20%C3%9Ast%C3%AD%20nad%20Labem",
+        "availability": "Info o dostupnosti na vyžádání"
+    },
+    {
+        "id": 100050579,
+        "url": "https://czap.cz/Sys/PublicProfile/100050579/5485226",
+        "name": "Andres, Jan",
+        "membership": "Řádné členství",
+        "location": "Vyšehradská 320/49, Praha 2 – Nové Město",
+        "mapycom_url": "https://mapy.com/zakladni?q=Vy%C5%A1ehradsk%C3%A1%20320/49%2C%20Praha%202%20%E2%80%93%20Nov%C3%A9%20M%C4%9Bsto",
+        "googlemaps_url": "https://www.google.com/maps?q=Vy%C5%A1ehradsk%C3%A1%20320/49%2C%20Praha%202%20%E2%80%93%20Nov%C3%A9%20M%C4%9Bsto",
+        "availability": "Info o dostupnosti na vyžádání"
+    },
+    {
+        "id": 100066211,
+        "url": "https://czap.cz/Sys/PublicProfile/100066211/5485226",
+        "name": "Benedová, Tereza",
+        "membership": "Kandidátní členství - ve výcviku",
+        "location": "Václavská 129, Jindřichův Hradec",
+        "mapycom_url": "https://mapy.com/zakladni?q=V%C3%A1clavsk%C3%A1%20129%2C%20Jind%C5%99ich%C5%AFv%20Hradec",
+        "googlemaps_url": "https://www.google.com/maps?q=V%C3%A1clavsk%C3%A1%20129%2C%20Jind%C5%99ich%C5%AFv%20Hradec",
+        "availability": "Přijímám nové klienty"
+    },
+    {
+        "id": 100083235,
+        "url": "https://czap.cz/Sys/PublicProfile/100083235/5485226",
+        "name": "Nunvář, Aleš",
+        "membership": "Řádné členství",
+        "location": "Školní náměstí 11, Chrudim",
+        "mapycom_url": "https://mapy.com/zakladni?q=%C5%A0koln%C3%AD%20n%C3%A1m%C4%9Bst%C3%AD%2011%2C%20Chrudim",
+        "googlemaps_url": "https://www.google.com/maps?q=%C5%A0koln%C3%AD%20n%C3%A1m%C4%9Bst%C3%AD%2011%2C%20Chrudim",
+        "availability": "Přijímám nové klienty"
+    },
+    {
+        "id": 100086856,
+        "url": "https://czap.cz/Sys/PublicProfile/100086856/5485226",
+        "name": "Tůmová, Jana",
+        "membership": "Řádné členství",
+        "location": "Klimentská 1443/50, Praha 1",
+        "mapycom_url": "https://mapy.com/zakladni?q=Klimentsk%C3%A1%201443/50%2C%20Praha%201",
+        "googlemaps_url": "https://www.google.com/maps?q=Klimentsk%C3%A1%201443/50%2C%20Praha%201",
+        "availability": "Info o dostupnosti na vyžádání"
+    },
+    {
+        "id": 100091562,
+        "url": "https://czap.cz/Sys/PublicProfile/100091562/5485226",
+        "name": "Poláková, Dagmar",
+        "membership": "Řádné členství",
+        "location": "Na Rybníčku 387/6, Liberec",
+        "mapycom_url": "https://mapy.com/zakladni?q=Na%20Rybn%C3%AD%C4%8Dku%20387/6%2C%20Liberec",
+        "googlemaps_url": "https://www.google.com/maps?q=Na%20Rybn%C3%AD%C4%8Dku%20387/6%2C%20Liberec",
+        "availability": "Info o dostupnosti na vyžádání"
+    },
+    {
+        "id": 100091629,
+        "url": "https://czap.cz/Sys/PublicProfile/100091629/5485226",
+        "name": "Hýzler, Milan",
+        "membership": "Kandidátní členství - ve výcviku",
+        "location": "Ortenovo náměstí 448/9, Praha",
+        "mapycom_url": "https://mapy.com/zakladni?q=Ortenovo%20n%C3%A1m%C4%9Bst%C3%AD%20448/9%2C%20Praha",
+        "googlemaps_url": "https://www.google.com/maps?q=Ortenovo%20n%C3%A1m%C4%9Bst%C3%AD%20448/9%2C%20Praha",
+        "availability": "Přijímám nové klienty"
+    },
+    {
+        "id": 100129244,
+        "url": "https://czap.cz/Sys/PublicProfile/100129244/5485226",
+        "name": "Benešová, Hermína",
+        "membership": "Řádné členství",
+        "location": "Železná 18, Praha 1",
+        "mapycom_url": "https://mapy.com/zakladni?q=%C5%BDelezn%C3%A1%2018%2C%20Praha%201",
+        "googlemaps_url": "https://www.google.com/maps?q=%C5%BDelezn%C3%A1%2018%2C%20Praha%201",
         "availability": "Přijímám nové klienty"
     }
 ]
