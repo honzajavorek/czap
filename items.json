@@ -6440,16 +6440,6 @@
         "availability": "Přijímám nové klienty"
     },
     {
-        "id": 60548264,
-        "url": "https://czap.cz/Sys/PublicProfile/60548264/5485226",
-        "name": "Kolářová, Soňa",
-        "membership": "Kandidátní členství - ve výcviku",
-        "location": "Stojanova 372/8, Brno",
-        "mapycom_url": "https://mapy.com/zakladni?q=Stojanova%20372/8%2C%20Brno",
-        "googlemaps_url": "https://www.google.com/maps?q=Stojanova%20372/8%2C%20Brno",
-        "availability": "Přijímám nové klienty"
-    },
-    {
         "id": 60555432,
         "url": "https://czap.cz/Sys/PublicProfile/60555432/5485226",
         "name": "Šraděja, Jaroslav",
@@ -6627,16 +6617,6 @@
         "location": "Veselá 199/5, Brno - střed",
         "mapycom_url": "https://mapy.com/zakladni?q=Vesel%C3%A1%20199/5%2C%20Brno%20-%20st%C5%99ed",
         "googlemaps_url": "https://www.google.com/maps?q=Vesel%C3%A1%20199/5%2C%20Brno%20-%20st%C5%99ed",
-        "availability": "Přijímám nové klienty"
-    },
-    {
-        "id": 61043395,
-        "url": "https://czap.cz/Sys/PublicProfile/61043395/5485226",
-        "name": "Obluková, Hana",
-        "membership": "Řádné členství",
-        "location": "Pekařská 7, Brno",
-        "mapycom_url": "https://mapy.com/zakladni?q=Peka%C5%99sk%C3%A1%207%2C%20Brno",
-        "googlemaps_url": "https://www.google.com/maps?q=Peka%C5%99sk%C3%A1%207%2C%20Brno",
         "availability": "Přijímám nové klienty"
     },
     {
@@ -8067,6 +8047,16 @@
         "location": "Palackého nám. 175, Uherské Hradiště",
         "mapycom_url": "https://mapy.com/zakladni?q=Palack%C3%A9ho%20n%C3%A1m.%20175%2C%20Uhersk%C3%A9%20Hradi%C5%A1t%C4%9B",
         "googlemaps_url": "https://www.google.com/maps?q=Palack%C3%A9ho%20n%C3%A1m.%20175%2C%20Uhersk%C3%A9%20Hradi%C5%A1t%C4%9B",
+        "availability": "Přijímám nové klienty"
+    },
+    {
+        "id": 62347844,
+        "url": "https://czap.cz/Sys/PublicProfile/62347844/5485226",
+        "name": "Valentová, Lucie",
+        "membership": "Řádné členství",
+        "location": "Praha 1",
+        "mapycom_url": "https://mapy.com/zakladni?q=Praha%201",
+        "googlemaps_url": "https://www.google.com/maps?q=Praha%201",
         "availability": "Přijímám nové klienty"
     },
     {
@@ -16130,16 +16120,6 @@
         "availability": "Přijímám nové klienty"
     },
     {
-        "id": 71322441,
-        "url": "https://czap.cz/Sys/PublicProfile/71322441/5485226",
-        "name": "Baláková, Martina",
-        "membership": "Řádné členství",
-        "location": "K Novému nádraží 2203 (budova ZDAR), Velké Meziříčí",
-        "mapycom_url": "https://mapy.com/zakladni?q=K%20Nov%C3%A9mu%20n%C3%A1dra%C5%BE%C3%AD%202203%20%28budova%20ZDAR%29%2C%20Velk%C3%A9%20Mezi%C5%99%C3%AD%C4%8D%C3%AD",
-        "googlemaps_url": "https://www.google.com/maps?q=K%20Nov%C3%A9mu%20n%C3%A1dra%C5%BE%C3%AD%202203%20%28budova%20ZDAR%29%2C%20Velk%C3%A9%20Mezi%C5%99%C3%AD%C4%8D%C3%AD",
-        "availability": "Přijímám nové klienty"
-    },
-    {
         "id": 71324820,
         "url": "https://czap.cz/Sys/PublicProfile/71324820/5485226",
         "name": "Hodycová, Tereza",
@@ -17100,6 +17080,16 @@
         "availability": "Přijímám nové klienty"
     },
     {
+        "id": 72883588,
+        "url": "https://czap.cz/Sys/PublicProfile/72883588/5485226",
+        "name": "Brožová, Andrea",
+        "membership": "Řádné členství",
+        "location": null,
+        "mapycom_url": null,
+        "googlemaps_url": null,
+        "availability": ""
+    },
+    {
         "id": 72890716,
         "url": "https://czap.cz/Sys/PublicProfile/72890716/5485226",
         "name": "Kletečková, Eliška",
@@ -17577,6 +17567,16 @@
         "location": "Cesta domů, z.ú., Heleny Kočvářové 1, Praha 4",
         "mapycom_url": "https://mapy.com/zakladni?q=Cesta%20dom%C5%AF%2C%20z.%C3%BA.%2C%20Heleny%20Ko%C4%8Dv%C3%A1%C5%99ov%C3%A9%201%2C%20Praha%204",
         "googlemaps_url": "https://www.google.com/maps?q=Cesta%20dom%C5%AF%2C%20z.%C3%BA.%2C%20Heleny%20Ko%C4%8Dv%C3%A1%C5%99ov%C3%A9%201%2C%20Praha%204",
+        "availability": "Přijímám nové klienty"
+    },
+    {
+        "id": 74196663,
+        "url": "https://czap.cz/Sys/PublicProfile/74196663/5485226",
+        "name": "Langpaul, Martin",
+        "membership": "Řádné členství",
+        "location": "Bořivojova 17, Praha 3 Vinohrady",
+        "mapycom_url": "https://mapy.com/zakladni?q=Bo%C5%99ivojova%2017%2C%20Praha%203%20Vinohrady",
+        "googlemaps_url": "https://www.google.com/maps?q=Bo%C5%99ivojova%2017%2C%20Praha%203%20Vinohrady",
         "availability": "Přijímám nové klienty"
     },
     {
@@ -30110,6 +30110,26 @@
         "availability": "Přijímám nové klienty"
     },
     {
+        "id": 100070893,
+        "url": "https://czap.cz/Sys/PublicProfile/100070893/5485226",
+        "name": "Otevřelová, Renata",
+        "membership": "Řádné členství",
+        "location": "Úvoz 18, Jihlava",
+        "mapycom_url": "https://mapy.com/zakladni?q=%C3%9Avoz%2018%2C%20Jihlava",
+        "googlemaps_url": "https://www.google.com/maps?q=%C3%9Avoz%2018%2C%20Jihlava",
+        "availability": "Info o dostupnosti na vyžádání"
+    },
+    {
+        "id": 100078751,
+        "url": "https://czap.cz/Sys/PublicProfile/100078751/5485226",
+        "name": "Doubková, Veronika",
+        "membership": "Kandidátní členství - ve výcviku",
+        "location": "Pasteurova 905/10, Olomouc",
+        "mapycom_url": "https://mapy.com/zakladni?q=Pasteurova%20905/10%2C%20Olomouc",
+        "googlemaps_url": "https://www.google.com/maps?q=Pasteurova%20905/10%2C%20Olomouc",
+        "availability": "Přijímám nové klienty"
+    },
+    {
         "id": 100083235,
         "url": "https://czap.cz/Sys/PublicProfile/100083235/5485226",
         "name": "Nunvář, Aleš",
@@ -30148,6 +30168,16 @@
         "mapycom_url": "https://mapy.com/zakladni?q=Ortenovo%20n%C3%A1m%C4%9Bst%C3%AD%20448/9%2C%20Praha",
         "googlemaps_url": "https://www.google.com/maps?q=Ortenovo%20n%C3%A1m%C4%9Bst%C3%AD%20448/9%2C%20Praha",
         "availability": "Přijímám nové klienty"
+    },
+    {
+        "id": 100117627,
+        "url": "https://czap.cz/Sys/PublicProfile/100117627/5485226",
+        "name": "Herzigová, Lucie",
+        "membership": "Řádné členství",
+        "location": "Houškova 6, Plzeň",
+        "mapycom_url": "https://mapy.com/zakladni?q=Hou%C5%A1kova%206%2C%20Plze%C5%88",
+        "googlemaps_url": "https://www.google.com/maps?q=Hou%C5%A1kova%206%2C%20Plze%C5%88",
+        "availability": "Info o dostupnosti na vyžádání"
     },
     {
         "id": 100129244,
