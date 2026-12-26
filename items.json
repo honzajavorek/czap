@@ -30130,6 +30130,16 @@
         "availability": "Přijímám nové klienty"
     },
     {
+        "id": 100078966,
+        "url": "https://czap.cz/Sys/PublicProfile/100078966/5485226",
+        "name": "Tělupil, Milan",
+        "membership": "Řádné členství",
+        "location": "Opuštěná 9/2, Brno",
+        "mapycom_url": "https://mapy.com/zakladni?q=Opu%C5%A1t%C4%9Bn%C3%A1%209/2%2C%20Brno",
+        "googlemaps_url": "https://www.google.com/maps?q=Opu%C5%A1t%C4%9Bn%C3%A1%209/2%2C%20Brno",
+        "availability": "Přijímám nové klienty"
+    },
+    {
         "id": 100083235,
         "url": "https://czap.cz/Sys/PublicProfile/100083235/5485226",
         "name": "Nunvář, Aleš",
@@ -30178,6 +30188,16 @@
         "mapycom_url": "https://mapy.com/zakladni?q=Hou%C5%A1kova%206%2C%20Plze%C5%88",
         "googlemaps_url": "https://www.google.com/maps?q=Hou%C5%A1kova%206%2C%20Plze%C5%88",
         "availability": "Info o dostupnosti na vyžádání"
+    },
+    {
+        "id": 100117777,
+        "url": "https://czap.cz/Sys/PublicProfile/100117777/5485226",
+        "name": "Brynych, Ladislav",
+        "membership": "Řádné členství",
+        "location": "Mostecká 2087, Tábor",
+        "mapycom_url": "https://mapy.com/zakladni?q=Mosteck%C3%A1%202087%2C%20T%C3%A1bor",
+        "googlemaps_url": "https://www.google.com/maps?q=Mosteck%C3%A1%202087%2C%20T%C3%A1bor",
+        "availability": "Přijímám nové klienty"
     },
     {
         "id": 100129244,
