@@ -1524,9 +1524,9 @@
         "url": "https://czap.cz/Sys/PublicProfile/58885053/5485226",
         "name": "Kotvrda, Jindřich",
         "membership": "Řádné členství",
-        "location": "Prumperk 3, Brno",
-        "mapycom_url": "https://mapy.com/zakladni?q=Prumperk%203%2C%20Brno",
-        "googlemaps_url": "https://www.google.com/maps?q=Prumperk%203%2C%20Brno",
+        "location": "Žerotínovo náměstí 2, Olomouc",
+        "mapycom_url": "https://mapy.com/zakladni?q=%C5%BDerot%C3%ADnovo%20n%C3%A1m%C4%9Bst%C3%AD%202%2C%20Olomouc",
+        "googlemaps_url": "https://www.google.com/maps?q=%C5%BDerot%C3%ADnovo%20n%C3%A1m%C4%9Bst%C3%AD%202%2C%20Olomouc",
         "availability": "Info o dostupnosti na vyžádání"
     },
     {
@@ -1844,9 +1844,9 @@
         "url": "https://czap.cz/Sys/PublicProfile/58885088/5485226",
         "name": "Hanzlová, Andrea",
         "membership": "Řádné členství",
-        "location": "Věšínova 104/5, Praha 10",
-        "mapycom_url": "https://mapy.com/zakladni?q=V%C4%9B%C5%A1%C3%ADnova%20104/5%2C%20Praha%2010",
-        "googlemaps_url": "https://www.google.com/maps?q=V%C4%9B%C5%A1%C3%ADnova%20104/5%2C%20Praha%2010",
+        "location": "Národní 28, Praha 1",
+        "mapycom_url": "https://mapy.com/zakladni?q=N%C3%A1rodn%C3%AD%2028%2C%20Praha%201",
+        "googlemaps_url": "https://www.google.com/maps?q=N%C3%A1rodn%C3%AD%2028%2C%20Praha%201",
         "availability": "Přijímám nové klienty"
     },
     {
@@ -8447,7 +8447,7 @@
         "location": "Smetanovo náměstí 979/2, Ostrava",
         "mapycom_url": "https://mapy.com/zakladni?q=Smetanovo%20n%C3%A1m%C4%9Bst%C3%AD%20979/2%2C%20Ostrava",
         "googlemaps_url": "https://www.google.com/maps?q=Smetanovo%20n%C3%A1m%C4%9Bst%C3%AD%20979/2%2C%20Ostrava",
-        "availability": "Nepřijímám nové klienty"
+        "availability": "Přijímám nové klienty"
     },
     {
         "id": 62688419,
@@ -19754,9 +19754,9 @@
         "url": "https://czap.cz/Sys/PublicProfile/77329366/5485226",
         "name": "Bolinová Fialová, Jitka",
         "membership": "Řádné členství",
-        "location": "Vrchlického 981/43, Liberec",
-        "mapycom_url": "https://mapy.com/zakladni?q=Vrchlick%C3%A9ho%20981/43%2C%20Liberec",
-        "googlemaps_url": "https://www.google.com/maps?q=Vrchlick%C3%A9ho%20981/43%2C%20Liberec",
+        "location": "Bednářská 91/6, Liberec",
+        "mapycom_url": "https://mapy.com/zakladni?q=Bedn%C3%A1%C5%99sk%C3%A1%2091/6%2C%20Liberec",
+        "googlemaps_url": "https://www.google.com/maps?q=Bedn%C3%A1%C5%99sk%C3%A1%2091/6%2C%20Liberec",
         "availability": "Přijímám nové klienty"
     },
     {
@@ -24520,16 +24520,6 @@
         "availability": "Info o dostupnosti na vyžádání"
     },
     {
-        "id": 95184978,
-        "url": "https://czap.cz/Sys/PublicProfile/95184978/5485226",
-        "name": "Sokoliová, Michaela",
-        "membership": "Kandidátní členství - ve výcviku",
-        "location": "Panská 391/12/1, Brno-střed-Brno-město",
-        "mapycom_url": "https://mapy.com/zakladni?q=Pansk%C3%A1%20391/12/1%2C%20Brno-st%C5%99ed-Brno-m%C4%9Bsto",
-        "googlemaps_url": "https://www.google.com/maps?q=Pansk%C3%A1%20391/12/1%2C%20Brno-st%C5%99ed-Brno-m%C4%9Bsto",
-        "availability": "Info o dostupnosti na vyžádání"
-    },
-    {
         "id": 95189472,
         "url": "https://czap.cz/Sys/PublicProfile/95189472/5485226",
         "name": "Kotrlá, Barbora",
@@ -25374,9 +25364,9 @@
         "url": "https://czap.cz/Sys/PublicProfile/95935374/5485226",
         "name": "Bílková, Andrea",
         "membership": "Řádné členství",
-        "location": "Spojovací 423, Řitka",
-        "mapycom_url": "https://mapy.com/zakladni?q=Spojovac%C3%AD%20423%2C%20%C5%98itka",
-        "googlemaps_url": "https://www.google.com/maps?q=Spojovac%C3%AD%20423%2C%20%C5%98itka",
+        "location": "Spojovací, Řitka",
+        "mapycom_url": "https://mapy.com/zakladni?q=Spojovac%C3%AD%2C%20%C5%98itka",
+        "googlemaps_url": "https://www.google.com/maps?q=Spojovac%C3%AD%2C%20%C5%98itka",
         "availability": "Přijímám nové klienty"
     },
     {
@@ -26877,6 +26867,16 @@
         "location": "Gorkého 17, Brno",
         "mapycom_url": "https://mapy.com/zakladni?q=Gork%C3%A9ho%2017%2C%20Brno",
         "googlemaps_url": "https://www.google.com/maps?q=Gork%C3%A9ho%2017%2C%20Brno",
+        "availability": "Info o dostupnosti na vyžádání"
+    },
+    {
+        "id": 97132546,
+        "url": "https://czap.cz/Sys/PublicProfile/97132546/5485226",
+        "name": "Spurný, Petr",
+        "membership": "Řádné členství",
+        "location": "Zámecká 24/3, Bruntál",
+        "mapycom_url": "https://mapy.com/zakladni?q=Z%C3%A1meck%C3%A1%2024/3%2C%20Brunt%C3%A1l",
+        "googlemaps_url": "https://www.google.com/maps?q=Z%C3%A1meck%C3%A1%2024/3%2C%20Brunt%C3%A1l",
         "availability": "Info o dostupnosti na vyžádání"
     },
     {
@@ -30090,6 +30090,16 @@
         "availability": "Info o dostupnosti na vyžádání"
     },
     {
+        "id": 100062962,
+        "url": "https://czap.cz/Sys/PublicProfile/100062962/5485226",
+        "name": "Sacha, Jana",
+        "membership": "Řádné členství",
+        "location": "Rašínova 2, Brno",
+        "mapycom_url": "https://mapy.com/zakladni?q=Ra%C5%A1%C3%ADnova%202%2C%20Brno",
+        "googlemaps_url": "https://www.google.com/maps?q=Ra%C5%A1%C3%ADnova%202%2C%20Brno",
+        "availability": "Info o dostupnosti na vyžádání"
+    },
+    {
         "id": 100066211,
         "url": "https://czap.cz/Sys/PublicProfile/100066211/5485226",
         "name": "Benedová, Tereza",
@@ -30148,6 +30158,16 @@
         "mapycom_url": "https://mapy.com/zakladni?q=Klimentsk%C3%A1%201443/50%2C%20Praha%201",
         "googlemaps_url": "https://www.google.com/maps?q=Klimentsk%C3%A1%201443/50%2C%20Praha%201",
         "availability": "Info o dostupnosti na vyžádání"
+    },
+    {
+        "id": 100090590,
+        "url": "https://czap.cz/Sys/PublicProfile/100090590/5485226",
+        "name": "Panská, Kristýna",
+        "membership": "Řádné členství",
+        "location": "Rechle 304, Vodňany",
+        "mapycom_url": "https://mapy.com/zakladni?q=Rechle%20304%2C%20Vod%C5%88any",
+        "googlemaps_url": "https://www.google.com/maps?q=Rechle%20304%2C%20Vod%C5%88any",
+        "availability": "Přijímám nové klienty"
     },
     {
         "id": 100091562,
