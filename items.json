@@ -13342,12 +13342,12 @@
     {
         "id": 68221743,
         "url": "https://czap.cz/Sys/PublicProfile/68221743/5485226",
-        "name": "Geisslerová, Jana",
+        "name": "Geisslerová, Janeta",
         "membership": "Řádné členství",
         "location": "Ctiradova 508/1, Praha",
         "mapycom_url": "https://mapy.com/zakladni?q=Ctiradova%20508/1%2C%20Praha",
         "googlemaps_url": "https://www.google.com/maps?q=Ctiradova%20508/1%2C%20Praha",
-        "availability": "Přijímám nové klienty"
+        "availability": "Info o dostupnosti na vyžádání"
     },
     {
         "id": 68233413,
@@ -13968,16 +13968,6 @@
         "mapycom_url": "https://mapy.com/zakladni?q=Mari%C3%A1nsk%C3%A9%20n%C3%A1m%C4%9Bst%C3%AD%202371%2C%20Uhersk%C3%BD%20Brod",
         "googlemaps_url": "https://www.google.com/maps?q=Mari%C3%A1nsk%C3%A9%20n%C3%A1m%C4%9Bst%C3%AD%202371%2C%20Uhersk%C3%BD%20Brod",
         "availability": "Přijímám nové klienty"
-    },
-    {
-        "id": 68582315,
-        "url": "https://czap.cz/Sys/PublicProfile/68582315/5485226",
-        "name": "Petr Šafránková, Anna",
-        "membership": "Kandidátní členství - ve výcviku",
-        "location": "Olomouc",
-        "mapycom_url": "https://mapy.com/zakladni?q=Olomouc",
-        "googlemaps_url": "https://www.google.com/maps?q=Olomouc",
-        "availability": "Nepřijímám nové klienty"
     },
     {
         "id": 68585558,
@@ -22654,9 +22644,9 @@
         "url": "https://czap.cz/Sys/PublicProfile/83038872/5485226",
         "name": "Veselková, Šárka",
         "membership": "Řádné členství",
-        "location": "Englišova, Opava",
-        "mapycom_url": "https://mapy.com/zakladni?q=Engli%C5%A1ova%2C%20Opava",
-        "googlemaps_url": "https://www.google.com/maps?q=Engli%C5%A1ova%2C%20Opava",
+        "location": "Olomoucká, Opava",
+        "mapycom_url": "https://mapy.com/zakladni?q=Olomouck%C3%A1%2C%20Opava",
+        "googlemaps_url": "https://www.google.com/maps?q=Olomouck%C3%A1%2C%20Opava",
         "availability": "Přijímám nové klienty"
     },
     {
@@ -25384,9 +25374,9 @@
         "url": "https://czap.cz/Sys/PublicProfile/95937182/5485226",
         "name": "Guman, Jakub",
         "membership": "Řádné členství",
-        "location": "Sedláčkova 11, Plzeň",
-        "mapycom_url": "https://mapy.com/zakladni?q=Sedl%C3%A1%C4%8Dkova%2011%2C%20Plze%C5%88",
-        "googlemaps_url": "https://www.google.com/maps?q=Sedl%C3%A1%C4%8Dkova%2011%2C%20Plze%C5%88",
+        "location": "Soukenická 7, Plzeň",
+        "mapycom_url": "https://mapy.com/zakladni?q=Soukenick%C3%A1%207%2C%20Plze%C5%88",
+        "googlemaps_url": "https://www.google.com/maps?q=Soukenick%C3%A1%207%2C%20Plze%C5%88",
         "availability": "Info o dostupnosti na vyžádání"
     },
     {
